@@ -1,0 +1,94 @@
+{
+  "container" : {
+    "appearances" : {
+      "netflix-hero-section" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.black.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "transparent"
+            },
+            "width" : {
+              "value" : "0px"
+            },
+            "style" : {
+              "value" : "none"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "netflix-content-section" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.netflix-dark.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "transparent"
+            },
+            "width" : {
+              "value" : "0px"
+            },
+            "style" : {
+              "value" : "none"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "netflix-panel" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.variant.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.netflix-gray-dark.@.value}"
+            },
+            "width" : {
+              "value" : "1px"
+            },
+            "style" : {
+              "value" : "solid"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.2.value}"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "netflix-hero-section" : {
+          "source" : "aira",
+          "description" : "Netflix hero section container with dark background and generous padding. Perfect for large banner areas at the top of pages."
+        },
+        "netflix-content-section" : {
+          "source" : "aira",
+          "description" : "Netflix content section container with dark gray background and standard spacing. Ideal for content rows and category sections."
+        },
+        "netflix-panel" : {
+          "source" : "aira",
+          "description" : "Netflix panel container with elevated dark background and subtle border. Used for info boxes, forms, and elevated content areas."
+        }
+      }
+    }
+  }
+}

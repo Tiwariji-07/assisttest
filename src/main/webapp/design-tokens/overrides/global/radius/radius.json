@@ -1,0 +1,37 @@
+{
+  "radius" : {
+    "base" : {
+      "value" : "4px"
+    },
+    "none" : {
+      "value" : "0px"
+    },
+    "xxs" : {
+      "value" : "2px"
+    },
+    "xs" : {
+      "value" : "4px"
+    },
+    "sm" : {
+      "value" : "6px"
+    },
+    "md" : {
+      "value" : "8px"
+    },
+    "lg" : {
+      "value" : "12px"
+    },
+    "xl" : {
+      "value" : "16px"
+    },
+    "xxl" : {
+      "value" : "24px"
+    },
+    "netflix-card" : {
+      "value" : "4px"
+    },
+    "netflix-button" : {
+      "value" : "2px"
+    }
+  }
+}

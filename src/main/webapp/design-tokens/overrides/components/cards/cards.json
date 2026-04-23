@@ -1,0 +1,219 @@
+{
+  "card" : {
+    "appearances" : {
+      "netflix-movie-card" : {
+        "mapping" : {
+          "border" : {
+            "width" : {
+              "value" : "0px"
+            },
+            "style" : {
+              "value" : "none"
+            },
+            "color" : {
+              "value" : "transparent"
+            },
+            "radius" : {
+              "value" : "{radius.netflix-card.value}"
+            }
+          },
+          "list" : {
+            "gap" : {
+              "value" : "{space.netflix-card-gap.value}"
+            }
+          },
+          "background" : {
+            "value" : "{color.netflix-dark.@.value}"
+          },
+          "shadow" : {
+            "value" : "none"
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.black.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          },
+          "body" : {
+            "padding" : {
+              "value" : "0px"
+            }
+          },
+          "footer" : {
+            "padding" : {
+              "value" : "{space.3.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "0px"
+              },
+              "style" : {
+                "value" : "none"
+              },
+              "color" : {
+                "value" : "transparent"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "{elevation.shadow.netflix-card-hover.value}"
+              }
+            },
+            "focus" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "{opacity.focus.value}"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "{elevation.shadow.3.value}"
+              }
+            },
+            "active" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "{elevation.shadow.2.value}"
+              }
+            }
+          }
+        }
+      },
+      "netflix-content-card" : {
+        "mapping" : {
+          "border" : {
+            "width" : {
+              "value" : "1px"
+            },
+            "style" : {
+              "value" : "solid"
+            },
+            "color" : {
+              "value" : "{color.netflix-gray-dark.@.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "list" : {
+            "gap" : {
+              "value" : "{space.4.value}"
+            }
+          },
+          "background" : {
+            "value" : "{color.surface.variant.@.value}"
+          },
+          "shadow" : {
+            "value" : "none"
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.white.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          },
+          "body" : {
+            "padding" : {
+              "value" : "{space.6.value}"
+            }
+          },
+          "footer" : {
+            "padding" : {
+              "value" : "{space.4.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "1px"
+              },
+              "style" : {
+                "value" : "solid"
+              },
+              "color" : {
+                "value" : "{color.netflix-gray-dark.@.value}"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "{elevation.shadow.2.value}"
+              },
+              "border" : {
+                "color" : {
+                  "value" : "{color.netflix-gray-medium.@.value}"
+                }
+              }
+            },
+            "focus" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "{opacity.focus.value}"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "none"
+              }
+            },
+            "active" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              },
+              "shadow" : {
+                "value" : "none"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "netflix-movie-card" : {
+          "source" : "aira",
+          "description" : "Netflix movie/show card with dark background, hover effects with elevation and scale. Perfect for content thumbnails in browse sections."
+        },
+        "netflix-content-card" : {
+          "source" : "aira",
+          "description" : "Netflix content card with dark background for displaying text content, descriptions, or info panels. Features subtle borders and spacing."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "top" : {
+    "appearances" : {
+      "netflix-navbar" : {
+        "mapping" : {
+          "height" : {
+            "value" : "68px"
+          },
+          "background" : {
+            "value" : "linear-gradient(180deg, {color.black.@.value} 0%, rgba(0, 0, 0, 0.7) 100%)"
+          },
+          "box" : {
+            "shadow" : {
+              "value" : "{elevation.shadow.2.value}"
+            }
+          },
+          "z" : {
+            "index" : {
+              "value" : "1000"
+            }
+          },
+          "border" : {
+            "color" : {
+              "value" : "transparent"
+            },
+            "style" : {
+              "value" : "none"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            },
+            "width" : {
+              "value" : "0px"
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "netflix-navbar" : {
+          "source" : "aira",
+          "description" : "Netflix dark navigation bar with black background and subtle gradient. Features minimal borders and elevated styling for prominent top-of-page navigation."
+        }
+      }
+    }
+  }
+}

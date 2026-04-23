@@ -1,0 +1,22 @@
+{
+  "opacity" : {
+    "hover" : {
+      "value" : "12%"
+    },
+    "focus" : {
+      "value" : "16%"
+    },
+    "active" : {
+      "value" : "20%"
+    },
+    "netflix-overlay" : {
+      "value" : "40%"
+    },
+    "netflix-hover" : {
+      "value" : "80%"
+    },
+    "disabled" : {
+      "value" : "50%"
+    }
+  }
+}

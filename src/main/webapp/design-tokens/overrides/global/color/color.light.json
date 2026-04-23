@@ -1,0 +1,147 @@
+{
+  "color" : {
+    "netflix-red" : {
+      "@" : {
+        "value" : "#E50914"
+      }
+    },
+    "netflix-dark" : {
+      "@" : {
+        "value" : "#141414"
+      }
+    },
+    "netflix-gray-dark" : {
+      "@" : {
+        "value" : "#2F2F2F"
+      }
+    },
+    "netflix-gray-medium" : {
+      "@" : {
+        "value" : "#808080"
+      }
+    },
+    "netflix-gray-light" : {
+      "@" : {
+        "value" : "#B3B3B3"
+      }
+    },
+    "netflix-black" : {
+      "@" : {
+        "value" : "#000000"
+      }
+    },
+    "netflix-white" : {
+      "@" : {
+        "value" : "#FFFFFF"
+      }
+    },
+    "primary" : {
+      "@" : {
+        "value" : "#E50914"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#FFE8E9"
+        }
+      }
+    },
+    "on-primary" : {
+      "@" : {
+        "value" : "#FFFFFF"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#410002"
+        }
+      }
+    },
+    "secondary" : {
+      "@" : {
+        "value" : "#2F2F2F"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#E8E8E8"
+        }
+      }
+    },
+    "on-secondary" : {
+      "@" : {
+        "value" : "#FFFFFF"
+      },
+      "container" : {
+        "@" : {
+          "value" : "#1A1A1A"
+        }
+      }
+    },
+    "background" : {
+      "@" : {
+        "value" : "#141414"
+      }
+    },
+    "on-background" : {
+      "@" : {
+        "value" : "#FFFFFF"
+      }
+    },
+    "surface" : {
+      "@" : {
+        "value" : "#1A1A1A"
+      },
+      "variant" : {
+        "@" : {
+          "value" : "#2F2F2F"
+        }
+      },
+      "container" : {
+        "@" : {
+          "value" : "#202020"
+        },
+        "low" : {
+          "@" : {
+            "value" : "#181818"
+          }
+        },
+        "lowest" : {
+          "@" : {
+            "value" : "#0F0F0F"
+          }
+        },
+        "high" : {
+          "@" : {
+            "value" : "#282828"
+          }
+        },
+        "highest" : {
+          "@" : {
+            "value" : "#333333"
+          }
+        }
+      }
+    },
+    "on-surface" : {
+      "@" : {
+        "value" : "#FFFFFF"
+      },
+      "variant" : {
+        "@" : {
+          "value" : "#B3B3B3"
+        }
+      }
+    },
+    "outline" : {
+      "@" : {
+        "value" : "#808080"
+      },
+      "variant" : {
+        "value" : "#404040"
+      }
+    },
+    "shadow" : {
+      "@" : {
+        "value" : "#000000"
+      }
+    }
+  }
+}

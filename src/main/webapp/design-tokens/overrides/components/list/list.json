@@ -1,0 +1,192 @@
+{
+  "list" : {
+    "appearances" : {
+      "netflix-content-row" : {
+        "mapping" : {
+          "background" : {
+            "value" : "transparent"
+          },
+          "min-height" : {
+            "value" : "auto"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "pointer-events" : {
+            "value" : "all"
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.white.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          },
+          "item" : {
+            "background" : {
+              "value" : "transparent"
+            },
+            "padding" : {
+              "value" : "{space.1.value}"
+            },
+            "header" : {
+              "padding" : {
+                "value" : "{space.4.value} {space.0.value}"
+              },
+              "background" : {
+                "value" : "transparent"
+              },
+              "color" : {
+                "value" : "{color.white.@.value}"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "item" : {
+                "background" : {
+                  "value" : "transparent"
+                }
+              },
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              }
+            },
+            "disabled" : {
+              "opacity" : {
+                "value" : "0.5"
+              },
+              "pointer-events" : {
+                "value" : "none"
+              }
+            }
+          }
+        }
+      },
+      "netflix-menu-list" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.netflix-dark.@.value}"
+          },
+          "min-height" : {
+            "value" : "auto"
+          },
+          "opacity" : {
+            "value" : "1"
+          },
+          "pointer-events" : {
+            "value" : "all"
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.white.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          },
+          "item" : {
+            "background" : {
+              "value" : "transparent"
+            },
+            "padding" : {
+              "value" : "{space.3.value} {space.4.value}"
+            },
+            "header" : {
+              "padding" : {
+                "value" : "{space.3.value} {space.4.value}"
+              },
+              "background" : {
+                "value" : "{color.netflix-gray-dark.@.value}"
+              },
+              "color" : {
+                "value" : "{color.netflix-gray-light.@.value}"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "{opacity.hover.value}"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "{opacity.focus.value}"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.netflix-gray-dark.@.value}"
+                }
+              },
+              "state" : {
+                "layer" : {
+                  "opacity" : {
+                    "value" : "0"
+                  }
+                }
+              }
+            },
+            "disabled" : {
+              "opacity" : {
+                "value" : "0.38"
+              },
+              "pointer-events" : {
+                "value" : "none"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "netflix-content-row" : {
+          "source" : "aira",
+          "description" : "Netflix horizontal content row for movie/show thumbnails. Dark background with minimal spacing, optimized for grid layouts."
+        },
+        "netflix-menu-list" : {
+          "source" : "aira",
+          "description" : "Netflix vertical menu list with dark backgrounds and hover states. Perfect for navigation menus and dropdown selections."
+        }
+      }
+    }
+  }
+}

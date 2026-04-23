@@ -1,0 +1,115 @@
+{
+  "label" : {
+    "appearances" : {
+      "netflix-title" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.white.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{display.large.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{font.weight.700.value}"
+          },
+          "line-height" : {
+            "value" : "{display.large.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "1px"
+          },
+          "font-family" : {
+            "value" : "{font.family.brand.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "netflix-subtitle" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.netflix-gray-light.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{h4.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{font.weight.600.value}"
+          },
+          "line-height" : {
+            "value" : "{h4.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "0.5px"
+          },
+          "font-family" : {
+            "value" : "{font.family.brand.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      },
+      "netflix-body" : {
+        "mapping" : {
+          "color" : {
+            "value" : "{color.on-surface.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "font-size" : {
+            "value" : "{body.large.font-size.value}"
+          },
+          "font-weight" : {
+            "value" : "{font.weight.400.value}"
+          },
+          "line-height" : {
+            "value" : "{body.large.line-height.value}"
+          },
+          "letter-spacing" : {
+            "value" : "{body.large.letter-spacing.value}"
+          },
+          "font-family" : {
+            "value" : "{font.family.brand.value}"
+          },
+          "background-color" : {
+            "value" : "none"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "netflix-title" : {
+          "source" : "aira",
+          "description" : "Netflix large title text for hero sections and page headings. Bold, prominent typography with increased letter spacing."
+        },
+        "netflix-subtitle" : {
+          "source" : "aira",
+          "description" : "Netflix subtitle text for section headings and category labels. Medium weight with subtle gray color."
+        },
+        "netflix-body" : {
+          "source" : "aira",
+          "description" : "Netflix body text for descriptions and general content. Regular weight with comfortable line height for readability."
+        }
+      }
+    }
+  }
+}

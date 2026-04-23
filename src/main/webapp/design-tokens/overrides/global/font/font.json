@@ -1,0 +1,15 @@
+{
+  "font" : {
+    "family" : {
+      "brand" : {
+        "value" : "Roboto, {font.family.backup.value}"
+      },
+      "plain" : {
+        "value" : "Roboto, {font.family.backup.value}"
+      },
+      "backup" : {
+        "value" : "Arial, Helvetica, sans-serif"
+      }
+    }
+  }
+}
